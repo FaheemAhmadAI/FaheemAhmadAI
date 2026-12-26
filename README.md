@@ -32,4 +32,4 @@ Building a portfolio of verified AI projects, research papers and production-min
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/faheem-ahmad-ai
-- GitHub: https://github.com/FaheemAhmad7532
+- GitHub: https://github.com/FaheemAhmadAI
